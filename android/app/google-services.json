@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "919543672129",
+    "project_id": "innovatech-916ea",
+    "storage_bucket": "innovatech-916ea.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:919543672129:android:acc620adc6a960f8c3c5c0",
+        "android_client_info": {
+          "package_name": "com.innovatech.messero"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKarUjKp2bCqTg9Vvr3aYF5SxBshyyXDI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
